@@ -1,0 +1,183 @@
+Transaction_ID,Transaction_Date,Staff_ID,Branch,Product_ID,Product,Customer_Type,Units,Unit_Price_NGN,Discount_NGN,Gross Profit,Net Sales,Payment_Method,Delivery_Days,Status
+TX0001,9/20/2026,ST102,Aba,PRD002,Vegetable Oil 5L,Retail,3,14500,0,43500,43500,Cash,6,Cancelled
+TX0002,9/8/2026,ST102,Owerri,PRD002,Vegetable Oil 5L,Retail,1,14500,0,14500,14500,POS,1,Completed
+TX0003,9/10/2026,ST101,Owerri,PRD004,Noodles Carton,Wholesale,8,12500,8000,100000,92000,POS,4,Completed
+TX0004,8/13/2026,ST104,Umuahia,PRD005,Beverage Pack,Retail,6,18000,0,108000,108000,Transfer,7,Completed
+TX0005,8/14/2026,ST104,Aba,PRD005,Beverage Pack,Retail,8,18000,11520,144000,132480,POS,3,Cancelled
+TX0006,9/19/2026,ST102,Umuahia,PRD006,Baby Diapers,Corporate,1,22000,0,22000,22000,Cash,7,Cancelled
+TX0007,7/30/2026,ST103,Owerri,PRD002,Vegetable Oil 5L,Retail,8,14500,2320,116000,113680,Transfer,2,Completed
+TX0008,9/24/2026,ST106,Aba,PRD005,Beverage Pack,Corporate,11,18000,0,198000,198000,Cash,4,Pending
+TX0009,8/18/2026,ST101,Umuahia,PRD005,Beverage Pack,Retail,7,18000,0,126000,126000,Transfer,3,Cancelled
+TX0010,7/9/2026,ST106,Port Harcourt,PRD004,Noodles Carton,Wholesale,11,12500,6875,137500,130625,Transfer,2,Completed
+TX0011,8/3/2026,ST106,Umuahia,PRD003,Detergent Pack,Wholesale,11,8500,7480,93500,86020,Transfer,5,Cancelled
+TX0012,8/21/2026,ST101,Umuahia,PRD006,Baby Diapers,Retail,9,22000,9900,198000,188100,Cash,6,Completed
+TX0013,7/21/2026,ST105,Aba,PRD007,Canned Tomatoes,Wholesale,7,9500,5320,66500,61180,Transfer,5,Completed
+TX0014,7/2/2026,ST104,Port Harcourt,PRD002,Vegetable Oil 5L,Wholesale,6,14500,0,87000,87000,Cash,4,Cancelled
+TX0015,7/1/2026,ST105,Umuahia,PRD005,Beverage Pack,Corporate,2,18000,720,36000,35280,POS,2,Pending
+TX0016,7/20/2026,ST103,Umuahia,PRD006,Baby Diapers,Corporate,9,22000,0,198000,198000,Transfer,1,Pending
+TX0017,7/15/2026,ST101,Port Harcourt,PRD006,Baby Diapers,Anonymous,1,22000,0,22000,22000,Cash,6,Completed
+TX0018,9/1/2026,ST102,Umuahia,PRD002,Vegetable Oil 5L,Corporate,10,14500,7250,145000,137750,POS,7,Completed
+TX0019,9/16/2026,ST103,Umuahia,PRD007,Canned Tomatoes,Corporate,11,9500,0,104500,104500,POS,6,Pending
+TX0020,8/17/2026,ST103,Owerri,PRD008,Bathing Soap Pack,Retail,4,7000,0,28000,28000,POS,5,Completed
+TX0021,7/30/2026,ST101,port harcourt,PRD004,Noodles Carton,Retail,12,12500,0,150000,150000,Cash,7,Completed
+TX0022,8/12/2026,ST105,Umuahia,PRD002,Vegetable Oil 5L,Retail,11,14500,7975,159500,151525,POS,5,Completed
+TX0023,9/12/2026,ST101,Umuahia,PRD008,Bathing Soap Pack,Retail,5,7000,0,35000,35000,Transfer,3,Completed
+TX0024,8/24/2026,ST104,Owerri,PRD007,Canned Tomatoes,Retail,3,9500,0,28500,28500,Transfer,7,Cancelled
+TX0025,7/14/2026,ST104,Umuahia,PRD004,Noodles Carton,Retail,9,12500,5625,112500,106875,Cash,3,Completed
+TX0026,8/29/2026,ST106,Aba,PRD004,Noodles Carton,Retail,11,12500,0,137500,137500,Cash,1,Completed
+TX0027,7/31/2026,ST101,Owerri,PRD003,Detergent Pack,Wholesale,8,8500,0,68000,68000,Cash,4,Completed
+TX0028,7/1/2026,ST106,Port Harcourt,PRD007,Canned Tomatoes,Corporate,5,9500,2375,47500,45125,POS,6,Completed
+TX0029,9/30/2026,ST105,Umuahia,PRD008,Bathing Soap Pack,Retail,3,7000,0,21000,21000,POS,1,Completed
+TX0030,8/10/2026,ST102,Aba,PRD001,Rice 25kg,Corporate,8,52000,33280,416000,382720,POS,1,Pending
+TX0031,7/24/2026,ST105,Aba,PRD002,Vegetable Oil 5L,Retail,4,14500,2900,58000,55100,Cash,5,Cancelled
+TX0032,9/15/2026,ST105,Aba,PRD001,Rice 25kg,Corporate,10,52000,41600,520000,478400,Transfer,2,Completed
+TX0033,9/24/2026,ST106,Umuahia,PRD006,Baby Diapers,Corporate,6,22000,0,132000,132000,Transfer,3,Completed
+TX0034,7/10/2026,ST105,Owerri,PRD001,Rice 25kg,Retail,10,52000,0,520000,520000,Cash,4,Pending
+TX0035,8/3/2026,ST102,Port Harcourt,PRD003,Detergent Pack,Wholesale,5,8500,850,42500,41650,POS,6,Completed
+TX0036,8/8/2026,ST101,Port Harcourt,PRD001,Rice 25kg,Wholesale,2,52000,0,104000,104000,POS,5,Cancelled
+TX0037,7/20/2026,ST106,Port Harcourt,PRD005,Beverage Pack,Retail,4,18000,1440,72000,70560,POS,7,Pending
+TX0038,8/3/2026,ST101,Port Harcourt,PRD008,Bathing Soap Pack,Wholesale,2,7000,700,14000,13300,Transfer,7,Completed
+TX0039,7/17/2026,ST104,Umuahia,PRD005,Beverage Pack,Corporate,8,18000,11520,144000,132480,POS,1,Cancelled
+TX0040,7/15/2026,ST105,Umuahia,PRD002,Vegetable Oil 5L,Corporate,1,14500,290,14500,14210,Cash,4,Pending
+TX0041,7/17/2026,ST106,Port Harcourt,PRD001,Rice 25kg,Retail,1,52000,1040,52000,50960,Cash,6,Completed
+TX0042,7/14/2026,ST102,Owerri,PRD006,Baby Diapers,Retail,12,22000,0,264000,264000,Unknown,4,Pending
+TX0043,7/4/2026,ST102,Port Harcourt,PRD003,Detergent Pack,Wholesale,11,8500,0,93500,93500,POS,1,Completed
+TX0044,8/18/2026,ST103,Owerri,PRD001,Rice 25kg,Wholesale,4,52000,10400,208000,197600,Cash,1,Completed
+TX0045,9/23/2026,ST103,Owerri,PRD004,Noodles Carton,Wholesale,3,12500,0,37500,37500,POS,4,Completed
+TX0046,9/25/2026,ST103,Aba,PRD006,Baby Diapers,Corporate,5,22000,0,110000,110000,Cash,5,Completed
+TX0047,8/25/2026,ST104,Port Harcourt,PRD006,Baby Diapers,Retail,12,22000,21120,264000,242880,Cash,3,Completed
+TX0048,7/6/2026,ST104,Aba,PRD007,Canned Tomatoes,Wholesale,9,9500,0,85500,85500,Cash,6,Pending
+TX0049,8/12/2026,ST106,Aba,PRD006,Baby Diapers,Wholesale,6,22000,10560,132000,121440,Transfer,4,Cancelled
+TX0050,9/28/2026,ST106,Umuahia,PRD005,Beverage Pack,Corporate,7,18000,6300,126000,119700,POS,5,Completed
+TX0051,8/8/2026,ST105,Aba,PRD007,Canned Tomatoes,Wholesale,7,9500,0,66500,66500,POS,3,Completed
+TX0052,8/29/2026,ST106,Owerri,PRD008,Bathing Soap Pack,Wholesale,4,7000,2240,28000,25760,POS,1,Cancelled
+TX0053,8/6/2026,ST102,Aba,PRD006,Baby Diapers,Retail,11,22000,4840,242000,237160,Cash,1,Completed
+TX0054,8/1/2026,ST106,Aba,PRD008,Bathing Soap Pack,Retail,9,7000,5040,63000,57960,Transfer,4,Completed
+TX0055,8/21/2026,ST104,Umuahia,PRD004,Noodles Carton,Retail,12,12500,0,150000,150000,Cash,7,Cancelled
+TX0056,9/28/2026,ST102,Aba,PRD008,Bathing Soap Pack,Wholesale,3,7000,0,21000,21000,POS,5,Pending
+TX0057,9/10/2026,ST105,Owerri,PRD006,Baby Diapers,Wholesale,11,22000,19360,242000,222640,Cash,6,Pending
+TX0058,8/30/2026,ST104,Port Harcourt,PRD008,Bathing Soap Pack,Corporate,13,7000,1820,91000,89180,Cash,3,Completed
+TX0059,8/26/2026,ST105,Port Harcourt,PRD002,Vegetable Oil 5L,Wholesale,5,14500,1450,72500,71050,Cash,2,Completed
+TX0060,7/30/2026,ST104,Umuahia,PRD007,Canned Tomatoes,Wholesale,4,9500,0,38000,38000,Transfer,5,Cancelled
+TX0061,8/29/2026,ST106,Aba,PRD007,Canned Tomatoes,Corporate,7,9500,3325,66500,63175,POS,4,Completed
+TX0062,8/31/2026,ST106,Port Harcourt,PRD001,Rice 25kg,Corporate,9,52000,23400,468000,444600,POS,7,Completed
+TX0063,9/16/2026,ST101,Owerri,PRD004,Noodles Carton,Wholesale,4,12500,2500,50000,47500,Transfer,6,Completed
+TX0064,9/25/2026,ST101,Umuahia,PRD007,Canned Tomatoes,Corporate,2,9500,1520,19000,17480,POS,5,Completed
+TX0065,9/23/2026,ST102,Aba,PRD001,Rice 25kg,Wholesale,7,52000,0,364000,364000,Transfer,4,Cancelled
+TX0066,8/11/2026,ST104,Owerri,PRD004,Noodles Carton,Wholesale,7,12500,4375,87500,83125,Cash,4,Completed
+TX0067,7/3/2026,ST101,Port Harcourt,PRD001,Rice 25kg,Corporate,11,52000,0,572000,572000,Cash,2,Completed
+TX0068,7/26/2026,ST101,Umuahia,PRD001,Rice 25kg,Corporate,3,52000,7800,156000,148200,POS,2,Completed
+TX0069,8/29/2026,ST106,Port Harcourt,PRD005,Beverage Pack,Corporate,10,18000,14400,180000,165600,Cash,3,Completed
+TX0070,7/14/2026,ST106,Port Harcourt,PRD001,Rice 25kg,Wholesale,11,52000,28600,572000,543400,Cash,1,Pending
+TX0071,9/14/2026,ST105,Aba,PRD004,Noodles Carton,Retail,5,12500,5000,62500,57500,Transfer,5,Cancelled
+TX0072,8/24/2026,ST104,Aba,PRD006,Baby Diapers,Retail,12,22000,5280,264000,258720,Cash,4,Pending
+TX0073,8/16/2026,ST103,Umuahia,PRD008,Bathing Soap Pack,Corporate,5,7000,2800,35000,32200,POS,7,Completed
+TX0074,8/31/2026,ST102,Owerri,PRD008,Bathing Soap Pack,Wholesale,10,7000,1400,70000,68600,Transfer,4,Cancelled
+TX0075,8/1/2026,ST102,Owerri,PRD008,Bathing Soap Pack,Wholesale,2,7000,700,14000,13300,Cash,3,Completed
+TX0076,8/3/2026,ST101,Port Harcourt,PRD006,Baby Diapers,Corporate,14,22000,6160,308000,301840,Cash,1,Pending
+TX0077,7/31/2026,ST106,Owerri,PRD007,Canned Tomatoes,Corporate,4,9500,1900,38000,36100,Transfer,4,Pending
+TX0078,7/3/2026,ST106,Port Harcourt,PRD002,Vegetable Oil 5L,Wholesale,7,14500,0,101500,101500,POS,3,Completed
+TX0079,8/30/2026,ST106,Aba,PRD006,Baby Diapers,Wholesale,10,22000,4400,220000,215600,Transfer,3,Cancelled
+TX0080,8/2/2026,ST106,Aba,PRD004,Noodles Carton,Retail,6,12500,1500,75000,73500,POS,2,Cancelled
+TX0081,7/25/2026,ST105,Owerri,PRD004,Noodles Carton,Corporate,12,12500,12000,150000,138000,Transfer,1,Completed
+TX0082,7/25/2026,ST106,Umuahia,PRD005,Beverage Pack,Retail,3,18000,1080,54000,52920,POS,2,Completed
+TX0083,8/5/2026,ST104,Aba,PRD001,Rice 25kg,Corporate,5,52000,0,260000,260000,Cash,5,Pending
+TX0084,8/6/2026,ST103,Owerri,PRD008,Bathing Soap Pack,Retail,7,7000,0,49000,49000,Cash,7,Completed
+TX0085,7/9/2026,ST102,Owerri,PRD007,Canned Tomatoes,Retail,10,9500,0,95000,95000,POS,3,Completed
+TX0086,7/11/2026,ST105,Aba,PRD004,Noodles Carton,Corporate,7,12500,7000,87500,80500,Cash,7,Pending
+TX0087,9/5/2026,ST103,Owerri,PRD007,Canned Tomatoes,Wholesale,3,9500,2280,28500,26220,POS,1,Completed
+TX0088,9/17/2026,ST101,Umuahia,PRD002,Vegetable Oil 5L,Corporate,4,14500,1160,58000,56840,Cash,2,Cancelled
+TX0089,9/9/2026,ST105,Umuahia,PRD002,Vegetable Oil 5L,Corporate,6,14500,4350,87000,82650,Transfer,1,Completed
+TX0090,7/30/2026,ST102,Port Harcourt,PRD005,Beverage Pack,Corporate,8,18000,0,144000,144000,Transfer,7,Cancelled
+TX0091,9/19/2026,ST102,Owerri,PRD004,Noodles Carton,Corporate,8,12500,0,100000,100000,Cash,1,Completed
+TX0092,7/8/2026,ST104,Port Harcourt,PRD003,Detergent Pack,Wholesale,12,8500,8160,102000,93840,Cash,4,Pending
+TX0093,9/27/2026,ST104,Owerri,PRD005,Beverage Pack,Anonymous,9,18000,12960,162000,149040,POS,1,Completed
+TX0094,8/25/2026,ST105,Port Harcourt,PRD006,Baby Diapers,Corporate,4,22000,0,88000,88000,Cash,7,Completed
+TX0095,9/25/2026,ST104,Aba,PRD005,Beverage Pack,Corporate,7,18000,10080,126000,115920,Cash,5,Completed
+TX0096,8/25/2026,ST103,Aba,PRD008,Bathing Soap Pack,Wholesale,8,7000,2800,56000,53200,Cash,7,Completed
+TX0097,7/21/2026,ST104,Owerri,PRD006,Baby Diapers,Corporate,8,22000,3520,176000,172480,POS,1,Cancelled
+TX0098,8/28/2026,ST105,Port Harcourt,PRD002,Vegetable Oil 5L,Wholesale,6,14500,0,87000,87000,POS,7,Completed
+TX0099,9/8/2026,ST105,Owerri,PRD008,Bathing Soap Pack,Wholesale,3,7000,1680,21000,19320,POS,4,Completed
+TX0100,7/7/2026,ST106,Port Harcourt,PRD004,Noodles Carton,Wholesale,3,12500,750,37500,36750,Transfer,1,Pending
+TX0101,7/4/2026,ST104,Umuahia,PRD004,Noodles Carton,Corporate,9,12500,0,112500,112500,Cash,2,Completed
+TX0102,7/15/2026,ST103,Aba,PRD008,Bathing Soap Pack,Corporate,3,7000,1050,21000,19950,POS,6,Cancelled
+TX0103,8/4/2026,ST102,Owerri,PRD007,Canned Tomatoes,Corporate,5,9500,2375,47500,45125,Cash,5,Completed
+TX0104,9/4/2026,ST103,Aba,PRD003,Detergent Pack,Corporate,7,8500,1190,59500,58310,Transfer,6,Completed
+TX0105,8/8/2026,ST103,Umuahia,PRD008,Bathing Soap Pack,Wholesale,11,7000,3850,77000,73150,POS,4,Completed
+TX0106,8/28/2026,ST102,Umuahia,PRD006,Baby Diapers,Wholesale,5,22000,8800,110000,101200,Cash,3,Cancelled
+TX0107,8/30/2026,ST101,Owerri,PRD007,Canned Tomatoes,Wholesale,11,9500,0,104500,104500,POS,5,Cancelled
+TX0108,8/12/2026,ST106,Owerri,PRD002,Vegetable Oil 5L,Retail,9,14500,6525,130500,123975,Transfer,7,Completed
+TX0109,9/22/2026,ST106,Aba,PRD003,Detergent Pack,Corporate,4,8500,680,34000,33320,POS,1,Completed
+TX0110,8/12/2026,ST101,Port Harcourt,PRD007,Canned Tomatoes,Corporate,14,9500,6650,133000,126350,Cash,2,Cancelled
+TX0111,9/19/2026,ST106,Umuahia,PRD005,Beverage Pack,Retail,1,18000,900,18000,17100,Cash,4,Cancelled
+TX0112,7/22/2026,ST103,Aba,PRD005,Beverage Pack,Wholesale,6,18000,0,108000,108000,Transfer,4,Completed
+TX0113,7/19/2026,ST102,Owerri,PRD004,Noodles Carton,Retail,11,12500,0,137500,137500,Cash,5,Pending
+TX0114,8/18/2026,ST106,Owerri,PRD004,Noodles Carton,Wholesale,4,12500,0,50000,50000,Transfer,3,Pending
+TX0115,9/24/2026,ST101,Owerri,PRD001,Rice 25kg,Retail,10,52000,41600,520000,478400,Transfer,5,Completed
+TX0116,8/8/2026,ST104,Port Harcourt,PRD007,Canned Tomatoes,Wholesale,5,9500,0,47500,47500,Cash,4,Completed
+TX0117,9/12/2026,ST101,Port Harcourt,PRD006,Baby Diapers,Wholesale,1,22000,1100,22000,20900,POS,7,Completed
+TX0118,7/7/2026,ST106,Port Harcourt,PRD008,Bathing Soap Pack,Retail,10,7000,1400,70000,68600,Unknown,5,Completed
+TX0119,8/2/2026,ST104,Aba,PRD003,Detergent Pack,Wholesale,11,8500,0,93500,93500,POS,3,Cancelled
+TX0120,7/17/2026,ST102,Port Harcourt,PRD002,Vegetable Oil 5L,Retail,12,14500,8700,174000,165300,Cash,7,Completed
+TX0121,9/8/2026,ST103,Port Harcourt,PRD006,Baby Diapers,Corporate,8,22000,3520,176000,172480,Transfer,1,Completed
+TX0122,7/19/2026,ST101,Owerri,PRD004,Noodles Carton,Wholesale,6,12500,0,75000,75000,Transfer,5,Pending
+TX0123,7/16/2026,ST104,Port Harcourt,PRD008,Bathing Soap Pack,Corporate,12,7000,1680,84000,82320,POS,3,Cancelled
+TX0124,7/14/2026,ST105,Owerri,PRD004,Noodles Carton,Wholesale,10,12500,10000,125000,115000,Cash,6,Completed
+TX0125,7/9/2026,ST101,Port Harcourt,PRD008,Bathing Soap Pack,Retail,7,7000,0,49000,49000,Cash,3,Cancelled
+TX0126,9/2/2026,ST104,Aba,PRD002,Vegetable Oil 5L,Wholesale,8,14500,0,116000,116000,POS,6,Completed
+TX0127,9/28/2026,ST105,Umuahia,PRD007,Canned Tomatoes,Wholesale,10,9500,0,95000,95000,Transfer,1,Completed
+TX0128,9/27/2026,ST101,Umuahia,PRD006,Baby Diapers,Wholesale,6,22000,0,132000,132000,Transfer,5,Completed
+TX0129,9/21/2026,ST104,Aba,PRD006,Baby Diapers,Retail,5,22000,0,110000,110000,POS,2,Completed
+TX0130,9/21/2026,ST102,Aba,PRD001,Rice 25kg,Corporate,4,52000,0,208000,208000,POS,2,Completed
+TX0131,9/14/2026,ST103,Umuahia,PRD004,Noodles Carton,Retail,3,12500,3000,37500,34500,Cash,5,Completed
+TX0132,8/2/2026,ST103,Aba,PRD003,Detergent Pack,Retail,1,8500,0,8500,8500,POS,3,Cancelled
+TX0133,7/3/2026,ST101,Port Harcourt,PRD003,Detergent Pack,Corporate,3,8500,1275,25500,24225,POS,1,Completed
+TX0134,8/30/2026,ST105,Port Harcourt,PRD008,Bathing Soap Pack,Wholesale,10,7000,0,70000,70000,POS,1,Pending
+TX0135,9/23/2026,ST104,Owerri,PRD005,Beverage Pack,Wholesale,1,18000,0,18000,18000,POS,1,Cancelled
+TX0136,9/1/2026,ST101,Aba,PRD008,Bathing Soap Pack,Retail,6,7000,3360,42000,38640,Transfer,5,Completed
+TX0137,9/20/2026,ST105,Owerri,PRD006,Baby Diapers,Wholesale,7,22000,3080,154000,150920,Transfer,1,Pending
+TX0138,9/28/2026,ST103,Umuahia,PRD002,Vegetable Oil 5L,Wholesale,7,14500,0,101500,101500,Transfer,4,Completed
+TX0139,7/13/2026,ST102,Owerri,PRD006,Baby Diapers,Wholesale,11,22000,4840,242000,237160,POS,4,Completed
+TX0140,7/9/2026,ST106,Aba,PRD002,Vegetable Oil 5L,Corporate,7,14500,0,101500,101500,Transfer,7,Completed
+TX0141,7/17/2026,ST106,Port Harcourt,PRD001,Rice 25kg,Wholesale,2,52000,5200,104000,98800,Transfer,7,Cancelled
+TX0142,7/7/2026,ST102,Port Harcourt,PRD005,Beverage Pack,Corporate,2,18000,2880,36000,33120,Cash,6,Completed
+TX0143,8/31/2026,ST103,Aba,PRD004,Noodles Carton,Retail,11,12500,2750,137500,134750,Cash,7,Completed
+TX0144,8/24/2026,ST103,Port Harcourt,PRD001,Rice 25kg,Corporate,4,52000,4160,208000,203840,Transfer,1,Completed
+TX0145,7/24/2026,ST106,Owerri,PRD003,Detergent Pack,Retail,3,8500,0,25500,25500,POS,2,Completed
+TX0146,8/18/2026,ST106,Owerri,PRD007,Canned Tomatoes,Wholesale,4,9500,760,38000,37240,POS,5,Completed
+TX0147,7/11/2026,ST101,Umuahia,PRD001,Rice 25kg,Corporate,10,52000,0,520000,520000,Transfer,4,Completed
+TX0148,9/23/2026,ST102,Owerri,PRD007,Canned Tomatoes,Wholesale,6,9500,2850,57000,54150,Cash,3,Pending
+TX0149,8/25/2026,ST105,Port Harcourt,PRD002,Vegetable Oil 5L,Wholesale,13,14500,0,188500,188500,Transfer,1,Cancelled
+TX0150,7/29/2026,ST102,Aba,PRD007,Canned Tomatoes,Retail,4,9500,760,38000,37240,Transfer,3,Completed
+TX0151,8/11/2026,ST102,Aba,PRD002,Vegetable Oil 5L,Retail,13,14500,9425,188500,179075,POS,6,Completed
+TX0152,7/30/2026,ST101,Aba,PRD006,Baby Diapers,Wholesale,12,22000,0,264000,264000,Transfer,1,Completed
+TX0153,8/10/2026,ST101,Owerri,PRD007,Canned Tomatoes,Wholesale,12,9500,5700,114000,108300,Cash,3,Cancelled
+TX0154,7/22/2026,ST104,Port Harcourt,PRD008,Bathing Soap Pack,Retail,7,7000,0,49000,49000,POS,4,Completed
+TX0155,9/6/2026,ST103,Owerri,PRD002,Vegetable Oil 5L,Retail,12,14500,3480,174000,170520,Cash,5,Completed
+TX0156,9/20/2026,ST101,Umuahia,PRD002,Vegetable Oil 5L,Retail,6,14500,0,87000,87000,Transfer,2,Completed
+TX0157,7/23/2026,ST105,Aba,PRD003,Detergent Pack,Wholesale,11,8500,4675,93500,88825,POS,4,Completed
+TX0158,9/26/2026,ST106,Port Harcourt,PRD006,Baby Diapers,Wholesale,1,22000,1100,22000,20900,Transfer,5,Pending
+TX0159,7/8/2026,ST101,Aba,PRD006,Baby Diapers,Retail,8,22000,8800,176000,167200,Transfer,7,Completed
+TX0160,8/6/2026,ST104,Aba,PRD002,Vegetable Oil 5L,Wholesale,12,14500,13920,174000,160080,POS,7,Pending
+TX0161,7/6/2026,ST102,Umuahia,PRD008,Bathing Soap Pack,Corporate,10,7000,3500,70000,66500,Cash,4,Completed
+TX0162,7/14/2026,ST102,Aba,PRD006,Baby Diapers,Retail,11,22000,0,242000,242000,POS,4,Pending
+TX0163,8/26/2026,ST103,Port Harcourt,PRD003,Detergent Pack,Wholesale,7,8500,2975,59500,56525,POS,1,Completed
+TX0164,9/19/2026,ST104,Aba,PRD006,Baby Diapers,Corporate,1,22000,1760,22000,20240,Transfer,6,Completed
+TX0165,9/23/2026,ST103,Port Harcourt,PRD003,Detergent Pack,Wholesale,9,8500,0,76500,76500,POS,6,Pending
+TX0166,8/20/2026,ST103,Aba,PRD003,Detergent Pack,Corporate,9,8500,3825,76500,72675,POS,6,Completed
+TX0167,9/26/2026,ST103,Owerri,PRD002,Vegetable Oil 5L,Wholesale,6,14500,0,87000,87000,Cash,3,Pending
+TX0168,9/1/2026,ST101,Umuahia,PRD004,Noodles Carton,Wholesale,1,12500,0,12500,12500,POS,7,Completed
+TX0169,9/6/2026,ST102,Port Harcourt,PRD001,Rice 25kg,Wholesale,3,52000,12480,156000,143520,Cash,7,Pending
+TX0170,9/27/2026,ST106,Owerri,PRD003,Detergent Pack,Corporate,7,8500,1190,59500,58310,Transfer,5,Completed
+TX0171,8/6/2026,ST102,Umuahia,PRD008,Bathing Soap Pack,Wholesale,5,7000,700,35000,34300,POS,5,Pending
+TX0172,8/26/2026,ST102,Port Harcourt,PRD008,Bathing Soap Pack,Wholesale,9,7000,5040,63000,57960,POS,2,Completed
+TX0173,8/2/2026,ST105,Owerri,PRD001,Rice 25kg,Corporate,9,52000,0,468000,468000,Transfer,1,Completed
+TX0174,7/21/2026,ST102,Owerri,PRD005,Beverage Pack,Retail,3,18000,2700,54000,51300,Transfer,3,Pending
+TX0175,7/4/2026,ST104,Aba,PRD007,Canned Tomatoes,Retail,9,9500,1710,85500,83790,Cash,3,Completed
+TX0176,7/29/2026,ST102,Port Harcourt,PRD001,Rice 25kg,Retail,12,52000,12480,624000,611520,Cash,3,Completed
+TX0177,8/30/2026,ST101,Owerri,PRD003,Detergent Pack,Retail,11,8500,0,93500,93500,Cash,7,Completed
+TX0178,7/20/2026,ST101,Aba,PRD007,Canned Tomatoes,Retail,4,9500,760,38000,37240,Cash,4,Completed
+TX0179,9/20/2026,ST101,Aba,PRD008,Bathing Soap Pack,Corporate,6,7000,3360,42000,38640,POS,5,Completed
+TX0180,7/31/2026,ST102,Port Harcourt,PRD003,Detergent Pack,Wholesale,1,8500,680,8500,7820,POS,4,Completed
+TX0181,8/8/2026,ST101,Port Harcourt,PRD001,Rice 25kg,Wholesale,2,52000,0,104000,104000,POS,5,Cancelled
+TX0182,9/19/2026,ST106,Umuahia,PRD005,Beverage Pack,Retail,1,18000,900,18000,17100,Cash,4,Cancelled
